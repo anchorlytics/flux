@@ -4,5 +4,10 @@ kind: Kustomization
 resources:
 - src.yaml
 - helm.yaml
-- values.yaml
+configMapGenerator:
+- name: csi-driver-values
+  files:
+  - values.yaml
+configurations:
+- kustomizeconfig.yaml
 

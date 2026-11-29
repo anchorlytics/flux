@@ -4,5 +4,11 @@ kind: Kustomization
 resources:
 - src.yaml
 - helm.yaml
-- values.yaml
+configMapGenerator:
+- name: ceph-operator-values
+  files:
+  - values.yaml
+configurations:
+- kustomizeconfig.yaml
+
 
