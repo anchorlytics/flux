@@ -16,4 +16,4 @@ spec:
       version: "0.15.3"
   valuesFrom:
   - kind: ConfigMap
-    name: helm-values
+    name: metallb-values

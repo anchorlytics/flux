@@ -5,5 +5,11 @@ namespace: kube-system
 resources:
 - src.yaml
 - helm.yaml
-- values.yaml
 - secret.yaml
+configMapGenerator:
+- name: kube-vip-values
+  files:
+  - values.yaml
+configurations:
+- kustomizeconfig.yaml
+

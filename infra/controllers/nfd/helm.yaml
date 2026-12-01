@@ -10,5 +10,5 @@ spec:
     name: nfd
   valuesFrom:
   - kind: ConfigMap
-    name: helm-values
+    name: nfd-values
 

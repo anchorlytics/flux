@@ -6,5 +6,11 @@ resources:
 - ns.yaml
 - src.yaml
 - helm.yaml
-- values.yaml
+configMapGenerator:
+- name: metallb-values
+  files:
+  - values.yaml
+configurations:
+- kustomizeconfig.yaml
+
 
