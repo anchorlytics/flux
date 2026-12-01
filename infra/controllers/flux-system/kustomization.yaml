@@ -4,6 +4,13 @@ kind: Kustomization
 namespace: flux-system
 resources:
 - ns.yaml
+- src.yaml
 - helm.yaml
-- values.yaml
+configMapGenerator:
+- name: flux-values
+  files:
+  - values.yaml
+configurations:
+- kustomizeconfig.yaml
+
 

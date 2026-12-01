@@ -10,5 +10,5 @@ spec:
     name: flux-operator
   valuesFrom:
   - kind: ConfigMap
-    name: helm-values
+    name: flux-values
 
