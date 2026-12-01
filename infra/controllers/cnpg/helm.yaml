@@ -16,5 +16,5 @@ spec:
       version: "0.27.1"
   valuesFrom:
   - kind: ConfigMap
-    name: helm-values
+    name: cnpg-values
 
