@@ -5,5 +5,4 @@ namespace: rook-ceph
 resources:
 - config.yaml
 - cluster
-- dashboard.yaml
 - pools
